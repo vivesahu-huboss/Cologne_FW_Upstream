@@ -9165,3 +9165,10 @@ Driver: pcie-rcar-gen4 - Renesas R-Car Gen4 PCIe controller
 File: rcar_gen4_pcie.bin
 
 Licence: Redistributable. See LICENCE.r8a779g_pcie_phy for details.
+--------------------------------------------------------------------------
+
+Driver: zynqmp_power - Xilinx ZynqMP SoC Power Management Unit FW
+
+File: xilinx/zynqmp/pmufw.bin
+
+Licence: MIT. See LICENSE.xilinx for details.
